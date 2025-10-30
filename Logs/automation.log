@@ -425,3 +425,217 @@
 09/06/2025 03:54:11 PM:INFO:******** Login Successful ********
 09/06/2025 03:54:11 PM:INFO:******** Starting Search Customer By Name *******
 09/06/2025 03:54:12 PM:INFO:******** Search Customer By Name *******
+09/10/2025 07:44:00 PM:INFO:************* Test 001 Login **************
+09/10/2025 07:44:00 PM:INFO:************* Verifying Home Page Title **************
+09/10/2025 07:44:03 PM:INFO:************* Home Page Title Test is Passed **************
+09/10/2025 07:44:04 PM:INFO:************* Verifying Login Test **************
+09/10/2025 07:44:07 PM:INFO:************* Login Test is Passed **************
+09/10/2025 07:44:30 PM:INFO:****** Test_003_AddCustomer *******
+09/10/2025 07:44:35 PM:INFO:****** Login Successful *******
+09/10/2025 07:44:35 PM:INFO:****** Starting Add Customer Test *********
+09/10/2025 07:44:39 PM:INFO:****** Providing Customer Info *******
+09/10/2025 07:44:46 PM:INFO:****** Saving Customer Info *******
+09/10/2025 07:44:46 PM:INFO:****** Add Customer Validation Started *******
+09/10/2025 07:44:46 PM:INFO:****** Add Customer Test Passed *******
+09/10/2025 07:44:47 PM:INFO:****** Ending Test_003_AddCustomer Test ******
+09/10/2025 07:44:48 PM:INFO:************* Test 001 Login **************
+09/10/2025 07:44:48 PM:INFO:************* Verifying Home Page Title **************
+09/10/2025 07:44:51 PM:INFO:************* Home Page Title Test is Passed **************
+09/10/2025 07:44:52 PM:INFO:************* Verifying Login Test **************
+09/10/2025 07:44:59 PM:INFO:************* Login Test is Passed **************
+09/10/2025 07:45:01 PM:INFO:************* Test_002_DDT_Login *************
+09/10/2025 07:45:01 PM:INFO:************* Verifying Login DDT Test **************
+09/10/2025 07:45:10 PM:INFO:**** PASSED ****
+09/10/2025 07:45:19 PM:INFO:**** PASSED ****
+09/10/2025 07:45:25 PM:INFO:**** PASSED ****
+09/10/2025 07:45:31 PM:INFO:**** PASSED ****
+09/10/2025 07:45:31 PM:INFO:****** Login DDT Test is Passed *****
+09/10/2025 07:45:31 PM:INFO:**** End of Login DDT Test *****
+09/10/2025 07:45:31 PM:INFO:******** Completed TC_Login_DDT 002 *****
+09/10/2025 07:45:32 PM:INFO:******** SearchCustomerByEmail_004 ********
+09/10/2025 07:45:37 PM:INFO:******** Login Successful ********
+09/10/2025 07:45:37 PM:INFO:******** Starting Search Customer By Email *******
+09/10/2025 07:45:39 PM:INFO:******** Search Customer By EmailID *******
+09/10/2025 07:45:43 PM:INFO:******** TC_SearchCustomerByEmail_004 Completed *******
+09/10/2025 07:45:45 PM:INFO:******** SearchCustomerByEmail_005 ********
+09/10/2025 07:45:49 PM:INFO:******** Login Successful ********
+09/10/2025 07:45:49 PM:INFO:******** Starting Search Customer By Name *******
+09/10/2025 07:45:51 PM:INFO:******** Search Customer By Name *******
+09/10/2025 07:45:55 PM:INFO:******** TC_SearchCustomerByName_005 Completed *******
+09/10/2025 11:31:33 PM:INFO:****** Test_003_AddCustomer *******
+09/10/2025 11:32:54 PM:INFO:****** Test_003_AddCustomer *******
+09/10/2025 11:32:59 PM:INFO:****** Login Successful *******
+09/10/2025 11:32:59 PM:INFO:****** Starting Add Customer Test *********
+09/10/2025 11:33:47 PM:INFO:****** Test_003_AddCustomer *******
+09/16/2025 06:42:32 PM:INFO:****** Test_003_AddCustomer *******
+09/16/2025 06:42:44 PM:INFO:****** Login Successful *******
+09/16/2025 06:42:44 PM:INFO:****** Starting Add Customer Test *********
+09/16/2025 06:42:53 PM:INFO:****** Providing Customer Info *******
+09/16/2025 06:42:56 PM:INFO:************* Test 001 Login **************
+09/16/2025 06:42:56 PM:INFO:************* Verifying Home Page Title **************
+09/16/2025 06:43:00 PM:INFO:************* Home Page Title Test is Passed **************
+09/16/2025 06:43:02 PM:INFO:************* Verifying Login Test **************
+09/16/2025 06:43:23 PM:INFO:************* Login Test is Passed **************
+09/16/2025 06:43:25 PM:INFO:************* Test_002_DDT_Login *************
+09/16/2025 06:43:25 PM:INFO:************* Verifying Login DDT Test **************
+09/16/2025 06:44:36 PM:INFO:**** PASSED ****
+09/16/2025 06:44:48 PM:INFO:**** PASSED ****
+09/16/2025 06:44:54 PM:INFO:**** PASSED ****
+09/16/2025 06:45:01 PM:INFO:**** PASSED ****
+09/16/2025 06:45:01 PM:INFO:****** Login DDT Test is Passed *****
+09/16/2025 06:45:01 PM:INFO:**** End of Login DDT Test *****
+09/16/2025 06:45:01 PM:INFO:******** Completed TC_Login_DDT 002 *****
+09/16/2025 06:45:03 PM:INFO:******** SearchCustomerByEmail_004 ********
+09/16/2025 06:45:45 PM:INFO:******** Login Successful ********
+09/16/2025 06:45:45 PM:INFO:******** Starting Search Customer By Email *******
+09/16/2025 06:45:48 PM:INFO:******** Search Customer By EmailID *******
+09/16/2025 06:45:53 PM:INFO:******** TC_SearchCustomerByEmail_004 Completed *******
+09/16/2025 06:45:54 PM:INFO:******** SearchCustomerByEmail_005 ********
+09/16/2025 06:46:36 PM:INFO:******** Login Successful ********
+09/16/2025 06:46:36 PM:INFO:******** Starting Search Customer By Name *******
+09/16/2025 06:46:41 PM:INFO:******** Search Customer By Name *******
+09/16/2025 06:46:45 PM:INFO:******** TC_SearchCustomerByName_005 Completed *******
+09/18/2025 09:43:28 AM:INFO:****** Test_003_AddCustomer *******
+09/18/2025 09:43:32 AM:INFO:****** Login Successful *******
+09/18/2025 09:43:32 AM:INFO:****** Starting Add Customer Test *********
+09/18/2025 09:43:36 AM:INFO:****** Providing Customer Info *******
+09/18/2025 09:43:39 AM:INFO:****** Saving Customer Info *******
+09/18/2025 09:43:39 AM:INFO:****** Add Customer Validation Started *******
+09/18/2025 09:43:40 AM:INFO:****** Add Customer Test Passed *******
+09/18/2025 09:43:40 AM:INFO:****** Ending Test_003_AddCustomer Test ******
+09/18/2025 09:43:42 AM:INFO:************* Test 001 Login **************
+09/18/2025 09:43:42 AM:INFO:************* Verifying Home Page Title **************
+09/18/2025 09:43:44 AM:INFO:************* Home Page Title Test is Passed **************
+09/18/2025 09:43:46 AM:INFO:************* Verifying Login Test **************
+09/18/2025 09:43:51 AM:INFO:************* Login Test is Passed **************
+09/18/2025 09:43:52 AM:INFO:************* Test_002_DDT_Login *************
+09/18/2025 09:43:52 AM:INFO:************* Verifying Login DDT Test **************
+09/18/2025 09:44:01 AM:INFO:**** PASSED ****
+09/18/2025 09:44:08 AM:INFO:**** PASSED ****
+09/18/2025 09:44:14 AM:INFO:**** PASSED ****
+09/18/2025 09:44:20 AM:INFO:**** PASSED ****
+09/18/2025 09:44:20 AM:INFO:****** Login DDT Test is Passed *****
+09/18/2025 09:44:21 AM:INFO:**** End of Login DDT Test *****
+09/18/2025 09:44:21 AM:INFO:******** Completed TC_Login_DDT 002 *****
+09/18/2025 09:44:22 AM:INFO:******** SearchCustomerByEmail_004 ********
+09/18/2025 09:44:27 AM:INFO:******** Login Successful ********
+09/18/2025 09:44:27 AM:INFO:******** Starting Search Customer By Email *******
+09/18/2025 09:44:28 AM:INFO:******** Search Customer By EmailID *******
+09/18/2025 09:44:33 AM:INFO:******** TC_SearchCustomerByEmail_004 Completed *******
+09/18/2025 09:44:34 AM:INFO:******** SearchCustomerByEmail_005 ********
+09/18/2025 09:44:39 AM:INFO:******** Login Successful ********
+09/18/2025 09:44:39 AM:INFO:******** Starting Search Customer By Name *******
+09/18/2025 09:44:42 AM:INFO:******** Search Customer By Name *******
+09/18/2025 09:44:46 AM:INFO:******** TC_SearchCustomerByName_005 Completed *******
+10/04/2025 03:23:30 PM:INFO:****** Test_003_AddCustomer *******
+10/04/2025 03:23:36 PM:INFO:****** Login Successful *******
+10/04/2025 03:23:36 PM:INFO:****** Starting Add Customer Test *********
+10/04/2025 03:23:40 PM:INFO:****** Providing Customer Info *******
+10/04/2025 03:23:42 PM:INFO:****** Saving Customer Info *******
+10/04/2025 03:23:42 PM:INFO:****** Add Customer Validation Started *******
+10/04/2025 03:23:43 PM:INFO:****** Add Customer Test Passed *******
+10/04/2025 03:23:43 PM:INFO:****** Ending Test_003_AddCustomer Test ******
+10/04/2025 03:23:45 PM:INFO:************* Test 001 Login **************
+10/04/2025 03:23:45 PM:INFO:************* Verifying Home Page Title **************
+10/04/2025 03:23:47 PM:INFO:************* Home Page Title Test is Passed **************
+10/04/2025 03:23:49 PM:INFO:************* Verifying Login Test **************
+10/04/2025 03:23:53 PM:INFO:************* Login Test is Passed **************
+10/04/2025 03:23:55 PM:INFO:************* Test_002_DDT_Login *************
+10/04/2025 03:23:55 PM:INFO:************* Verifying Login DDT Test **************
+10/04/2025 03:24:05 PM:INFO:**** PASSED ****
+10/04/2025 03:24:13 PM:INFO:**** PASSED ****
+10/04/2025 03:24:19 PM:INFO:**** PASSED ****
+10/04/2025 03:24:25 PM:INFO:**** PASSED ****
+10/04/2025 03:24:25 PM:INFO:****** Login DDT Test is Passed *****
+10/04/2025 03:24:25 PM:INFO:**** End of Login DDT Test *****
+10/04/2025 03:24:25 PM:INFO:******** Completed TC_Login_DDT 002 *****
+10/04/2025 03:24:27 PM:INFO:******** SearchCustomerByEmail_004 ********
+10/04/2025 03:24:31 PM:INFO:******** Login Successful ********
+10/04/2025 03:24:31 PM:INFO:******** Starting Search Customer By Email *******
+10/04/2025 03:24:35 PM:INFO:******** Search Customer By EmailID *******
+10/04/2025 03:24:39 PM:INFO:******** TC_SearchCustomerByEmail_004 Completed *******
+10/04/2025 03:24:40 PM:INFO:******** SearchCustomerByEmail_005 ********
+10/04/2025 03:24:46 PM:INFO:******** Login Successful ********
+10/04/2025 03:24:46 PM:INFO:******** Starting Search Customer By Name *******
+10/11/2025 07:42:24 PM:INFO:****** Test_003_AddCustomer *******
+10/11/2025 07:42:28 PM:INFO:****** Login Successful *******
+10/11/2025 07:42:28 PM:INFO:****** Starting Add Customer Test *********
+10/11/2025 07:42:33 PM:INFO:****** Providing Customer Info *******
+10/11/2025 07:42:36 PM:INFO:****** Saving Customer Info *******
+10/11/2025 07:42:36 PM:INFO:****** Add Customer Validation Started *******
+10/11/2025 07:42:37 PM:INFO:****** Add Customer Test Passed *******
+10/11/2025 07:42:37 PM:INFO:****** Ending Test_003_AddCustomer Test ******
+10/11/2025 07:42:38 PM:INFO:************* Test 001 Login **************
+10/11/2025 07:42:38 PM:INFO:************* Verifying Home Page Title **************
+10/11/2025 07:42:40 PM:INFO:************* Home Page Title Test is Passed **************
+10/11/2025 07:42:41 PM:INFO:************* Verifying Login Test **************
+10/11/2025 07:42:47 PM:INFO:************* Login Test is Passed **************
+10/11/2025 07:42:49 PM:INFO:************* Test_002_DDT_Login *************
+10/11/2025 07:42:49 PM:INFO:************* Verifying Login DDT Test **************
+10/11/2025 07:42:59 PM:INFO:**** PASSED ****
+10/11/2025 07:43:07 PM:INFO:**** PASSED ****
+10/11/2025 07:43:13 PM:INFO:**** PASSED ****
+10/11/2025 07:43:19 PM:INFO:**** PASSED ****
+10/11/2025 07:43:19 PM:INFO:****** Login DDT Test is Passed *****
+10/11/2025 07:43:19 PM:INFO:**** End of Login DDT Test *****
+10/11/2025 07:43:19 PM:INFO:******** Completed TC_Login_DDT 002 *****
+10/11/2025 07:43:21 PM:INFO:******** SearchCustomerByEmail_004 ********
+10/11/2025 07:43:25 PM:INFO:******** Login Successful ********
+10/11/2025 07:43:25 PM:INFO:******** Starting Search Customer By Email *******
+10/11/2025 07:43:28 PM:INFO:******** Search Customer By EmailID *******
+10/11/2025 07:43:32 PM:INFO:******** TC_SearchCustomerByEmail_004 Completed *******
+10/11/2025 07:43:34 PM:INFO:******** SearchCustomerByEmail_005 ********
+10/11/2025 07:43:40 PM:INFO:******** Login Successful ********
+10/11/2025 07:43:40 PM:INFO:******** Starting Search Customer By Name *******
+10/11/2025 07:43:43 PM:INFO:******** Search Customer By Name *******
+10/11/2025 07:43:47 PM:INFO:******** TC_SearchCustomerByName_005 Completed *******
+10/11/2025 07:45:42 PM:INFO:****** Test_003_AddCustomer *******
+10/11/2025 07:45:49 PM:INFO:****** Login Successful *******
+10/11/2025 07:45:49 PM:INFO:****** Starting Add Customer Test *********
+10/11/2025 07:45:54 PM:INFO:****** Providing Customer Info *******
+10/11/2025 07:46:01 PM:INFO:****** Saving Customer Info *******
+10/11/2025 07:46:01 PM:INFO:****** Add Customer Validation Started *******
+10/11/2025 07:46:02 PM:INFO:****** Add Customer Test Passed *******
+10/11/2025 07:46:03 PM:INFO:****** Ending Test_003_AddCustomer Test ******
+10/11/2025 07:46:04 PM:INFO:************* Test 001 Login **************
+10/11/2025 07:46:04 PM:INFO:************* Verifying Home Page Title **************
+10/11/2025 07:46:09 PM:INFO:************* Home Page Title Test is Passed **************
+10/11/2025 07:46:11 PM:INFO:************* Verifying Login Test **************
+10/11/2025 07:46:17 PM:INFO:************* Login Test is Passed **************
+10/11/2025 07:46:19 PM:INFO:************* Test_002_DDT_Login *************
+10/11/2025 07:46:19 PM:INFO:************* Verifying Login DDT Test **************
+10/11/2025 07:46:28 PM:INFO:**** PASSED ****
+10/11/2025 07:46:36 PM:INFO:**** PASSED ****
+10/11/2025 07:46:42 PM:INFO:**** PASSED ****
+10/11/2025 07:46:48 PM:INFO:**** PASSED ****
+10/11/2025 07:46:48 PM:INFO:****** Login DDT Test is Passed *****
+10/11/2025 07:46:48 PM:INFO:**** End of Login DDT Test *****
+10/11/2025 07:46:48 PM:INFO:******** Completed TC_Login_DDT 002 *****
+10/11/2025 07:46:50 PM:INFO:******** SearchCustomerByEmail_004 ********
+10/11/2025 07:46:55 PM:INFO:******** Login Successful ********
+10/11/2025 07:46:55 PM:INFO:******** Starting Search Customer By Email *******
+10/11/2025 07:46:57 PM:INFO:******** Search Customer By EmailID *******
+10/11/2025 07:47:01 PM:INFO:******** TC_SearchCustomerByEmail_004 Completed *******
+10/11/2025 07:47:03 PM:INFO:******** SearchCustomerByEmail_005 ********
+10/11/2025 07:47:09 PM:INFO:******** Login Successful ********
+10/11/2025 07:47:09 PM:INFO:******** Starting Search Customer By Name *******
+10/11/2025 07:56:01 PM:INFO:************* Test 001 Login **************
+10/11/2025 07:56:01 PM:INFO:************* Verifying Home Page Title **************
+10/11/2025 07:56:40 PM:INFO:************* Home Page Title Test is Passed **************
+10/11/2025 07:56:42 PM:INFO:************* Verifying Login Test **************
+10/11/2025 07:56:48 PM:INFO:************* Login Test is Passed **************
+10/11/2025 07:57:22 PM:INFO:************* Test 001 Login **************
+10/11/2025 07:57:22 PM:INFO:************* Verifying Home Page Title **************
+10/11/2025 07:57:25 PM:INFO:************* Home Page Title Test is Passed **************
+10/11/2025 07:57:26 PM:INFO:************* Verifying Login Test **************
+10/11/2025 07:57:30 PM:INFO:************* Login Test is Passed **************
+10/11/2025 08:04:40 PM:INFO:****** Test_003_AddCustomer *******
+10/11/2025 08:04:45 PM:INFO:****** Login Successful *******
+10/11/2025 08:04:45 PM:INFO:****** Starting Add Customer Test *********
+10/11/2025 08:04:49 PM:INFO:****** Providing Customer Info *******
+10/11/2025 08:04:52 PM:INFO:****** Saving Customer Info *******
+10/11/2025 08:04:52 PM:INFO:****** Add Customer Validation Started *******
+10/11/2025 08:04:53 PM:INFO:****** Add Customer Test Passed *******
+10/11/2025 08:04:53 PM:INFO:****** Ending Test_003_AddCustomer Test ******
+10/11/2025 08:04:55 PM:INFO:************* Verifying Login Test **************
+10/11/2025 08:05:02 PM:INFO:************* Login Test is Passed **************
